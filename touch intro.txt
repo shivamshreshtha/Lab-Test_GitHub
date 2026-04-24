@@ -1,2 +1,6 @@
 Hello, my name is Shivam Shreshtha.
 I am learning Git and GitHub.
+
+
+I am doing DevSecOps Practical 
+I am doing BTech CS - AIML
